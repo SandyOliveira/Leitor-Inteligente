@@ -1,0 +1,157 @@
+ body {
+     background-color: #0d1117;
+     color: white;
+     margin: 0;
+     height: 100vh;
+     overflow: hidden;
+     font-family: system-ui, -apple-system, sans-serif;
+ }
+
+
+ /* Wrapper principal */
+ .chat-wrapper {
+     height: 90vh;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+     transition: 0.6s ease;
+     padding: 20px;
+ }
+
+
+ /* Quando ativa */
+ .chat-wrapper.active {
+     justify-content: flex-start;
+     padding-top: 40px;
+ }
+
+
+ /* Área de mensagens */
+ .chat-box {
+     position: absolute;
+     top: 0;
+     bottom: 0;
+     width: 100%;
+     max-width: 750px;
+     padding: 80px 20px 140px 20px;
+     overflow-y: auto;
+     display: none;
+     flex-direction: column;
+     gap: 15px;
+ }
+
+
+ /* Esconder barra de rolagem */
+ .chat-box::-webkit-scrollbar {
+     width: 0px;
+ }
+
+
+ .chat-box {
+     scrollbar-width: none;
+ }
+
+
+ /* Ativa mensagens */
+ .chat-wrapper.active .chat-box {
+     display: flex;
+ }
+
+
+ /* Mensagens */
+ .message {
+     max-width: 75%;
+     padding: 12px 16px;
+     border-radius: 18px;
+     font-size: 15px;
+     line-height: 1.4;
+ }
+
+
+ .user-message {
+     background-color: #2f81f7;
+     align-self: flex-end;
+     border-bottom-right-radius: 5px;
+ }
+
+
+ .bot-message {
+     background-color: #30363d;
+     align-self: flex-start;
+     border-bottom-left-radius: 5px;
+ }
+
+
+ /* Input */
+ .input-area {
+     position: fixed;
+     width: 100%;
+     display: flex;
+     justify-content: center;
+     transition: 0.6s ease;
+ }
+
+
+ /* Começa no meio */
+ .input-area.centered {
+     top: 50%;
+     transform: translateY(-50%);
+ }
+
+
+ /* Depois desce */
+ .input-area.bottom {
+     bottom: 30px;
+ }
+
+
+ .input-wrapper {
+     width: 100%;
+     max-width: 750px;
+     background-color: rgba(22, 27, 34, 0.95);
+     backdrop-filter: blur(10px);
+     border-radius: 30px;
+     display: flex;
+     align-items: center;
+     padding: 10px 15px;
+     border: 1px solid #30363d;
+ }
+
+
+ textarea {
+     background: transparent;
+     border: none;
+     resize: none;
+     color: white;
+     flex: 1;
+     outline: none;
+     font-size: 15px;
+     max-height: 120px;
+ }
+
+
+ button {
+     background: none;
+     border: none;
+     color: #8b949e;
+     font-size: 22px;
+     margin-right: 10px;
+     cursor: pointer;
+ }
+
+
+ button:hover {
+     color: #2f81f7;
+ }
+
+
+ .hidden {
+     display: none;
+ }
+
+
+ h1 {
+     margin-bottom: 30px;
+     font-weight: 500;
+ }
